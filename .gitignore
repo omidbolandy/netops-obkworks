@@ -1,0 +1,71 @@
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies and build output
+node_modules/
+.venv/
+dist/
+dist-ssr/
+coverage/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local credential and connection material
+*.token
+*.secret
+*.credentials
+*.connection-string
+
+# Private keys and certificates
+*.pem
+*.key
+*.p8
+*.p12
+*.pfx
+*.p7b
+*.p7c
+*.crt
+*.cer
+*.der
+*.csr
+*.jks
+*.keystore
+
+# Sensitive local diagnostic reports
+/server/preflight-result.txt
+/tools/runtime-grants-validator/evidence/
+/server/temporary-*.mjs
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.sw?
+
+# Vercel local configuration
+.vercel/
+
+# Local-only project documentation
+/docs/
+
+# Local-only Stage 1B integration target
+/server/integration/stage-1b/target.js

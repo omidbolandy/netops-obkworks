@@ -1,0 +1,51 @@
+# Environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Private keys, certificates, and local certificate directories
+*.key
+**/*.key
+*.pem
+**/*.pem
+*.crt
+**/*.crt
+*.cer
+**/*.cer
+*.p12
+**/*.p12
+*.pfx
+**/*.pfx
+*.der
+**/*.der
+*.csr
+**/*.csr
+certs/
+**/certs/
+
+# Vercel local metadata
+.vercel/
+**/.vercel/
+
+# Dependencies and generated artifacts
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+coverage/
+**/coverage/
+tools/runtime-grants-validator/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+**/.pytest_cache/
+
+# Editor and operating-system artifacts
+.vscode/
+**/.vscode/
+.DS_Store
+**/.DS_Store
+Thumbs.db
+**/Thumbs.db

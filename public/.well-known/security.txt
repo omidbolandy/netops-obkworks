@@ -1,0 +1,5 @@
+# Renew the Expires date before it passes.
+Contact: https://www.obkworks.tr/contact
+Expires: 2027-06-14T00:00:00Z
+Canonical: https://netops.obkworks.tr/.well-known/security.txt
+Preferred-Languages: fa, en
