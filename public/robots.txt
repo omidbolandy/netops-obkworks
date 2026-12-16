@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /app
+Disallow: /api/
+Disallow: /__ui-preview
+
+Sitemap: https://netops.obkworks.tr/sitemap.xml

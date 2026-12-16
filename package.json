@@ -1,0 +1,30 @@
+{
+  "name": "obk-netops",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test src/api/client.test.js src/api/management.test.js src/components/public/loginFlow.test.js src/management/viewLogic.test.js src/management/topologyLogic.test.js src/management/sessionLogic.test.js src/stores/auth.test.js src/router/guards.test.js"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.70.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vue-flow/core": "^1.48.2",
+    "axios": "^1.21.0",
+    "chart.js": "^4.6.1",
+    "pinia": "^4.1.0",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.44",
+    "vue-router": "^5.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.10",
+    "vite": "^8.3.6"
+  }
+}

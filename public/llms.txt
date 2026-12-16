@@ -1,0 +1,17 @@
+# obk NetOps
+
+> obk NetOps is a network infrastructure management and documentation platform for organizing structured information about network assets and their relationships.
+
+The platform supports documenting and organizing sites, devices, interfaces, connections, IP addressing, VLANs, and racks.
+
+## Product
+
+- [Home](https://netops.obkworks.tr/): Product overview.
+- [Features](https://netops.obkworks.tr/features): Publicly described infrastructure management and documentation capabilities.
+
+## Public information
+
+- [About](https://netops.obkworks.tr/about): Product background and scope.
+- [FAQ](https://netops.obkworks.tr/faq): Answers about the product and its current capabilities.
+- [Privacy](https://netops.obkworks.tr/privacy): Privacy information.
+- [Contact](https://netops.obkworks.tr/contact): Public contact page.

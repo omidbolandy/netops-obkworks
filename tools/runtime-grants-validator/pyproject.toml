@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obk-runtime-grants-validator"
+version = "0.1.0"
+description = "Static fixture-testable validator for Runtime PostgreSQL grant artifacts"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "pglast==8.8",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest==8.4.2",
+]
+
+[project.scripts]
+runtime-grants-validator = "runtime_grants_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
