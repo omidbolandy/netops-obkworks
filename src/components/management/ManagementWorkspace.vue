@@ -23,6 +23,7 @@ import {
 import {
   formatDashboardMetric,
   formatDashboardTimestamp,
+  formatIsoTimestamp,
   getDashboardMetricGroups,
 } from '../../management/dashboardMetrics.js'
 import {
@@ -1297,7 +1298,9 @@ function formatCell(value, fieldKey) {
   if (fieldKey === 'roleCode' && ['admin', 'network-engineer', 'viewer'].includes(value)) {
     return t(`roles.${value === 'network-engineer' ? 'networkEngineer' : value}`)
   }
-  if (typeof value === 'string') return localizedValue(value, fieldKey)
+  if (typeof value === 'string') {
+    return formatIsoTimestamp(value, language.locale) ?? localizedValue(value, fieldKey)
+  }
   return String(value)
 }
 
@@ -1670,6 +1673,12 @@ onBeforeUnmount(clearInventorySearchTimer)
         </template>
         <template #cell-roleCode="{ value }">
           {{ t(`roles.${value === 'network-engineer' ? 'networkEngineer' : value}`) }}
+        </template>
+        <template #cell-createdAt="{ value }">
+          {{ formatCell(value, 'createdAt') }}
+        </template>
+        <template #cell-occurredAt="{ value }">
+          {{ formatCell(value, 'occurredAt') }}
         </template>
       </DataTable>
       </div>
