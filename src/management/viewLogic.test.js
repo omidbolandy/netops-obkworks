@@ -59,6 +59,7 @@ import { translate, translations } from '../i18n/translations.js'
 import {
   formatDashboardMetric,
   formatDashboardTimestamp,
+  formatIsoTimestamp,
   getDashboardMetricGroups,
 } from './dashboardMetrics.js'
 import { AUDIT_ACTIONS } from '../../server/src/repositories/auditRepository.js'
@@ -205,6 +206,18 @@ test('Dashboard numbers and generated timestamp use the selected locale', () => 
     new Intl.DateTimeFormat('fa', { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(timestamp)),
   )
   assert.equal(formatDashboardTimestamp('not-a-timestamp', 'en'), null)
+
+  for (const value of [
+    '2026-12-18T15:12:24.274Z',
+    '2026-12-08T15:12:09.046403+00:00',
+  ]) {
+    const formatted = formatIsoTimestamp(value, 'en')
+    assert.equal(formatted, formatDashboardTimestamp(value, 'en'))
+    assert.ok(formatted)
+    assert.ok(!formatted.includes('T'))
+  }
+  assert.equal(formatIsoTimestamp('2026-12-18', 'en'), null)
+  assert.equal(formatIsoTimestamp('not-a-timestamp', 'en'), null)
 })
 
 test('all supported reports retain their APIs and include useful response fields', () => {
