@@ -82,7 +82,7 @@ Versions below are the locked versions in the repository's package lockfiles.
 | Routing                   | Vue Router                 | 5.4.0        |
 | HTTP client               | Axios                      | 1.21.0       |
 | Backend runtime/framework | Node.js / Express          | 24.x / 5.3.0 |
-| Database                  | PostgreSQL on Neon         | —            |
+| Database                  | PostgreSQL on Neon         | 18           |
 | Database driver           | `@neondatabase/serverless` | 1.2.0        |
 
 ## Architecture
