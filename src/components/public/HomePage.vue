@@ -31,6 +31,33 @@ const organizationBenefits = computed(() => [
   { title: t('public.home.value.items.logical.title'), description: t('public.home.value.items.logical.description') },
   { title: t('public.home.value.items.access.title'), description: t('public.home.value.items.access.description') },
 ])
+
+const ecosystemSites = computed(() => [
+  {
+    key: 'obkworks',
+    href: 'https://www.obkworks.tr',
+    title: t('public.home.ecosystem.sites.obkworks.title'),
+    description: t('public.home.ecosystem.sites.obkworks.description'),
+  },
+  {
+    key: 'invoice',
+    href: 'https://invoice.obkworks.tr',
+    title: t('public.home.ecosystem.sites.invoice.title'),
+    description: t('public.home.ecosystem.sites.invoice.description'),
+  },
+  {
+    key: 'sla',
+    href: 'https://sla.obkworks.tr',
+    title: t('public.home.ecosystem.sites.sla.title'),
+    description: t('public.home.ecosystem.sites.sla.description'),
+  },
+  {
+    key: 'topology',
+    href: 'https://topology.obkworks.tr',
+    title: t('public.home.ecosystem.sites.topology.title'),
+    description: t('public.home.ecosystem.sites.topology.description'),
+  },
+])
 </script>
 
 <template>
@@ -239,6 +266,64 @@ const organizationBenefits = computed(() => [
       </div>
     </section>
 
+    <section class="home-section home-ecosystem" aria-labelledby="home-ecosystem-title">
+      <div class="home-section-inner">
+        <div class="home-section-heading home-section-heading-centered">
+          <p class="home-section-eyebrow">{{ t('public.home.ecosystem.eyebrow') }}</p>
+          <h2 id="home-ecosystem-title">{{ t('public.home.ecosystem.title') }}</h2>
+          <p>{{ t('public.home.ecosystem.description') }}</p>
+        </div>
+
+        <div class="home-ecosystem-grid">
+          <a
+            v-for="site in ecosystemSites"
+            :key="site.key"
+            :href="site.href"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="home-ecosystem-card"
+            :class="`home-ecosystem-card-${site.key}`"
+          >
+            <span class="home-ecosystem-icon" aria-hidden="true">
+              <svg v-if="site.key === 'obkworks'" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="22" fill="#101b2e" />
+                <path d="M32 10c6 6 9 13.2 9 22s-3 16-9 22c-6-6-9-13.2-9-22s3-16 9-22Z" stroke="#5eead4" stroke-width="2.2" fill="none" />
+                <path d="M10 32h44M14.5 20h35M14.5 44h35" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+              <svg v-else-if="site.key === 'invoice'" viewBox="0 0 64 64" fill="none">
+                <rect x="14" y="8" width="36" height="48" rx="6" fill="#101b2e" />
+                <rect x="21" y="18" width="22" height="5" rx="2.5" fill="#5eead4" />
+                <rect x="21" y="29" width="22" height="4" rx="2" fill="#2563eb" />
+                <rect x="21" y="37" width="14" height="4" rx="2" fill="#2563eb" />
+                <circle cx="44" cy="46" r="10" fill="#0f766e" />
+                <path d="M39.5 46.3l3 3 6-6.4" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              </svg>
+              <svg v-else-if="site.key === 'sla'" viewBox="0 0 64 64" fill="none">
+                <path d="M32 8l20 7v15c0 13-8.5 21.5-20 26-11.5-4.5-20-13-20-26V15l20-7Z" fill="#101b2e" />
+                <path d="M32 8l20 7v15c0 13-8.5 21.5-20 26V8Z" fill="#17243b" />
+                <path d="M22 32l7 7 13-14" stroke="#5eead4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+              </svg>
+              <svg v-else viewBox="0 0 64 64" fill="none">
+                <path d="M32 16v12M32 44v-8M32 36L18 46M32 36l14 10" stroke="#94a3b8" stroke-width="2.4" stroke-linecap="round" />
+                <circle cx="32" cy="12" r="6" fill="#2563eb" />
+                <circle cx="18" cy="50" r="6" fill="#0f766e" />
+                <circle cx="46" cy="50" r="6" fill="#0f766e" />
+                <circle cx="32" cy="36" r="5" fill="#101b2e" />
+              </svg>
+            </span>
+
+            <h3>{{ site.title }}</h3>
+            <p>{{ site.description }}</p>
+
+            <span class="home-ecosystem-link">
+              {{ t('public.home.ecosystem.visit') }}
+              <ArrowRight class="home-action-icon" aria-hidden="true" />
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="home-final-cta" aria-labelledby="home-final-title">
       <div class="home-final-inner public-final-cta-panel">
         <div class="public-final-cta-copy">
@@ -254,3 +339,90 @@ const organizationBenefits = computed(() => [
     </section>
   </div>
 </template>
+
+<style scoped>
+.home-ecosystem-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.home-ecosystem-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 1.75rem 1.5rem;
+  border-radius: 1.1rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.home-ecosystem-card:hover,
+.home-ecosystem-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: #B5D9F5;
+  box-shadow: 0 16px 32px -18px rgba(16, 27, 46, 0.35);
+}
+
+.home-ecosystem-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: #E6EFFB;
+}
+
+.home-ecosystem-icon svg {
+  width: 36px;
+  height: 36px;
+}
+
+.home-ecosystem-card h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #101b2e;
+}
+
+.home-ecosystem-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #55657d;
+}
+
+.home-ecosystem-link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.home-ecosystem-link .home-action-icon {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+.home-ecosystem-card:hover .home-ecosystem-link .home-action-icon {
+  transform: translateX(4px);
+}
+
+.home-ecosystem-link .home-action-icon:dir(rtl) {
+  transform: scaleX(-1);
+}
+
+.home-ecosystem-card:hover .home-ecosystem-link .home-action-icon:dir(rtl) {
+  transform: scaleX(-1) translateX(4px);
+}
+</style>
