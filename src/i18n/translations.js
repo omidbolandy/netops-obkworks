@@ -221,6 +221,18 @@ export const translations = {
             access: { title: 'Controlled role-based access', description: 'Separate administrative and read-only access through established user roles.' },
           },
         },
+        ecosystem: {
+          eyebrow: 'Part of the obk Works ecosystem',
+          title: 'Explore the rest of obk Works',
+          description: 'obk NetOps is one of several tools built under obk Works. Take a look at the others.',
+          visit: 'Visit site',
+          sites: {
+            obkworks: { title: 'obk Works', description: 'The main obk Works website — portfolio, projects, and ways to get in touch.' },
+            invoice: { title: 'obk Invoice', description: 'A lightweight tool for creating and managing invoices.' },
+            sla: { title: 'obk SLA', description: 'Register service-level agreements and generate reports on them.' },
+            topology: { title: 'obk Topology', description: 'Visualize and explore network topology diagrams online.' },
+          },
+        },
         final: {
           eyebrow: 'obk NetOps',
           title: 'Bring structure and clarity to network infrastructure management',
@@ -932,6 +944,18 @@ export const translations = {
             relationships: { title: 'دید بهتر به زیرساخت', description: 'ارتباط سایت‌ها، تجهیزات، رابط‌ها، رک‌ها و شبکه‌های منطقی را درک کنید.' },
             logical: { title: 'اطلاعات IP و VLAN سازمان‌دهی‌شده', description: 'فضاهای آدرس و بخش‌بندی منطقی را با رکوردهای ساختاریافته نگهداری کنید.' },
             access: { title: 'دسترسی کنترل‌شده مبتنی بر نقش', description: 'دسترسی مدیریتی و فقط‌خواندنی را با نقش‌های کاربر تفکیک کنید.' },
+          },
+        },
+        ecosystem: {
+          eyebrow: 'بخشی از اکوسیستم obk Works',
+          title: 'بقیه‌ی محصولات obk Works رو ببینید',
+          description: 'obk NetOps یکی از چند ابزاری هست که زیر مجموعه‌ی obk Works ساخته شده. نگاهی به بقیه‌شون بندازید.',
+          visit: 'مشاهده سایت',
+          sites: {
+            obkworks: { title: 'obk Works', description: 'سایت اصلی obk Works — نمونه‌کارها، پروژه‌ها و راه‌های ارتباطی.' },
+            invoice: { title: 'obk Invoice', description: 'ابزاری ساده برای صدور و مدیریت فاکتور.' },
+            sla: { title: 'obk SLA', description: 'ثبت توافق‌نامه‌های سطح خدمات (SLA) و دریافت گزارش از آن‌ها.' },
+            topology: { title: 'obk Topology', description: 'مشاهده و بررسی نمودارهای توپولوژی شبکه به‌صورت آنلاین.' },
           },
         },
         final: {
