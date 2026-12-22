@@ -15,3 +15,19 @@ The platform supports documenting and organizing sites, devices, interfaces, con
 - [FAQ](https://netops.obkworks.tr/faq): Answers about the product and its current capabilities.
 - [Privacy](https://netops.obkworks.tr/privacy): Privacy information.
 - [Contact](https://netops.obkworks.tr/contact): Public contact page.
+
+## Related projects
+
+obk NetOps is part of the obk Works ecosystem, a set of independent tools built by the same author (Omid Bolandy Natag).
+
+- [obkworks](https://www.obkworks.tr/): Personal portfolio site featuring web development tools, Cisco and Windows Server networking labs, IT infrastructure calculators, and technical articles.
+- [obk Invoice](https://invoice.obkworks.tr/): An online IT quote and invoice generator with English and Persian support, and PDF and Excel export.
+- [obk SLA](https://sla.obkworks.tr/): A tool for recording service uptime and downtime incidents, calculating monthly SLA performance, and exporting PDF reports.
+- [obk Topology](https://topology.obkworks.tr/): A browser-based network topology diagram designer with ready-made templates and flexible export options.
+
+## Contact
+
+- Email: omidbolandy@gmail.com
+- GitHub: https://github.com/omidbolandy
+- LinkedIn: https://www.linkedin.com/in/omid-bolandy
+- Telegram: https://t.me/obkWorksBot
